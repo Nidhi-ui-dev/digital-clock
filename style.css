@@ -1,0 +1,45 @@
+
+
+
+
+body{
+background: linear-gradient(45deg,#08001f,#30197d);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+font-family:Arial;
+}
+
+.container{
+background: rgba(255,255,255,0.1);
+padding:40px;
+border-radius:10px;
+backdrop-filter: blur(40px);
+}
+
+.clock{
+display:flex;
+gap:20px;
+color:white;
+}
+
+.box{
+text-align:center;
+}
+
+h1{
+font-size:70px;
+margin:0;
+}
+
+p{
+margin:0;
+font-size:14px;
+}
+
+.dots{
+font-size:70px;
+position:relative;
+top:-8px;
+}
